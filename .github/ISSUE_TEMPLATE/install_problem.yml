@@ -29,6 +29,6 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: Support report (if Heystack got installed)
-      description: "`~/heystack/bin/heystack-doctor --report` (versions before 0.14.1: `heystack-doctor` without `--report`)"
+      label: Support report (if Madstack got installed)
+      description: "`~/madstack/bin/madstack-doctor --report` (versions before 0.14.1: `madstack-doctor` without `--report`)"
       render: markdown

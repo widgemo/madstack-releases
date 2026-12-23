@@ -17,7 +17,7 @@ body:
     id: report
     attributes:
       label: Support report
-      description: "Run `~/heystack/bin/heystack-doctor --report` (Docker: `docker compose exec heystack heystack-doctor --report`) and paste the output. If it says the option is unknown (versions before 0.14.1), run it without `--report` and paste that."
+      description: "Run `~/madstack/bin/madstack-doctor --report` (Docker: `docker compose exec madstack madstack-doctor --report`) and paste the output. If it says the option is unknown (versions before 0.14.1), run it without `--report` and paste that."
       render: markdown
     validations:
       required: true
@@ -25,5 +25,5 @@ body:
     id: logs
     attributes:
       label: Log lines (optional)
-      description: "`journalctl --user -u heystack -n 50` (Docker: `docker compose logs --tail 50 heystack`). Remove anything private."
+      description: "`journalctl --user -u madstack -n 50` (Docker: `docker compose logs --tail 50 madstack`). Remove anything private."
       render: text

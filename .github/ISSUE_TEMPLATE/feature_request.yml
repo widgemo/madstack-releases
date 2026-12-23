@@ -1,5 +1,5 @@
 name: Idea or feature request
-description: Something Heystack should do, or do better
+description: Something Madstack should do, or do better
 labels: ["idea"]
 body:
   - type: textarea

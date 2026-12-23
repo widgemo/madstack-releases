@@ -1,0 +1,21 @@
+Madstack
+Copyright (c) 2024-2026 Widgemo LLC
+
+Madstack is free software, licensed under the GNU Affero General Public License,
+version 3 only (AGPL-3.0-only). See the file LICENSE.
+
+Trademarks. Madstack and Widgemo are trademarks of Widgemo LLC. This licence does
+not grant any rights to them (AGPL section 7(e)): a modified version must not use
+the name "Madstack" or the Widgemo name or logo as its own name.
+
+Attribution. As an additional requirement under section 7(b) of the AGPL, every
+modified version of Madstack must keep the credit "Madstack by Widgemo" in the
+About box of its web app and keep this NOTICE file with the software, and must
+say plainly that it is a modified version.
+
+Source code. People who use Madstack over a network can get the source of the
+version they use from the "Source code" link in the About box and on the sign-in
+page. A modified build points that link to its own source with MADSTACK_SOURCE_URL.
+
+Third-party software included in Madstack keeps its own licences: see
+THIRD-PARTY-NOTICES.txt.
